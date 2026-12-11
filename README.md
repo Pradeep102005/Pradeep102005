@@ -24,7 +24,7 @@
 
 ### 💼 Recruiter?
 
-[Have a look at my Resume](https://drive.google.com/file/d/15jH4CkU7lWa79_sd1jvnI6e6hntW6Wf9/view?usp=sharing)
+[Have a look at my Resume](https://drive.google.com/file/d/1tz7szgFGmfQjsUA3bPiG-dyxjYO7RGBW/view?usp=sharing)
 
 <br>
 
